@@ -1,27 +1,27 @@
 SF Architecture and Data Modeling
 ------------
 Describe the architecture Salesforce has.
-- Multi-tenant architecture with shared resources governed by governing factors to limit the over-use of resources
-
+- Multi-tenant architecture, meaning different orgs share the same resources 
+and we are limited to what resources we can consume by Governor Limits
 
 What is an ERD?
 - Entity-relationship diagram
 a chart that visually represents the relationships between database tables
 
 Name 4 standard objects and their typical use.
-- Users: A user in the organization
-- Contacts: a person associated with an account.
-- Accounts: Represents an individual account, which is an organization or person involved with your business (such as customers, competitors, and partners).
-- Products: Service organization is offering
+- Users : Anyone who will log in to salesforce, typically your employees
+- Contacts: A representative of an account, the point of contact with the company.
+- Accounts: Represents an organization that has business with your company.
+- Products: Service or goods that your company sells
 
 Where is the case-sensitive, 15 digit ID found?
-- in the URL address bar
+- in the url of the record page
 
 Name 9 field data types.
 - checkbox
 - picklist
 - currency
-- multi select picklist
+- multiselectpicklist
 - phone
 - date/time
 - geolocation
