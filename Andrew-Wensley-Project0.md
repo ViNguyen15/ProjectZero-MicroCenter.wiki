@@ -25,8 +25,6 @@ UI
 
 > -Groups has two list views, one for large groups (3+ members), and one for small groups (2 or fewer)
 
-> **Charts:** 2 in Ads, 1 in Groups
-
 > **Page Layouts:** Created by and Last modified by removed on all tabs, auto numbers hidden on all junction objects.
 
 > **Record types:** Ads have two available types; Graphic and Video. Video Format is restricted to Not Applicable for Graphic Ads.
