@@ -1,17 +1,30 @@
 -requirements
+
 Dynamic forms
+
 Optionally one action button which you know you want
 
+
 -problems
+
 Maybe account should be required field for ad (and any other required fields)
+
 Ad cost field can contain partial cents
+
 Should make certain junction combinations unique
+
 Groups name overlaps with preexisting tab
+
 Add total friends field in contact (see friends list situation below)
+
 Add list view(friends vs friend requests)
+
 Page layouts for standard objects?
+
 Clean up records
+
 Add buttons for create new junctions
+
 
 
 -notes
