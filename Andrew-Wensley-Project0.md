@@ -23,7 +23,7 @@ UI
 
 > -Posts has separate view for Flagged Posts
 
-> -Groups has two list views, one for large groups (4+ members), and one for small groups (3 or fewer)
+> -Groups has two list views, one for large groups (3+ members), and one for small groups (2 or fewer)
 
 > **Charts:** 2 in Ads, 1 in Groups
 
