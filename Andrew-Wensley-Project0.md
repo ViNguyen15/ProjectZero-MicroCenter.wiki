@@ -34,11 +34,11 @@ UI
 > **Dynamic Forms:**
 
 Appendix A (Objects)
-> Accounts
+> Account: defaults
 
-> Contacts
+> Contact: defaults
 
-> Cases: lookup(Post)
+> Case: lookup(Post)
 
 > Group: Group Name(text), Date Created(date), Main Page(url), Total Members(rollup)
 
