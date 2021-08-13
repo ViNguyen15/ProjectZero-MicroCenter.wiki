@@ -1,6 +1,6 @@
 Examples of Required Concepts
 
-Objects
+Data Model
 > Appendix A
 
 Security
