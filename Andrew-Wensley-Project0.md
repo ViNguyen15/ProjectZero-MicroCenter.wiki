@@ -40,112 +40,30 @@ Appendix A (Objects)
 
 > Contacts
 
-> Cases
+> Cases: lookup(Post)
 
-> -lookup(Post)
+> Group: Group Name(text), Date Created(date), Main Page(url), Total Members(rollup)
 
-> Group
+> Post: Name(auto number), Contact, Time Created(date/time), Edited(checkbox), Flagged(checkbox), Total Likes(rollup)
 
-> -Group Name(text)
+> Ad: Name(text), Account, Record Types(Graphic/Video), video format(picklist), cost per ad(currency), total views(rollup), total revenue generated(formula)
 
-> -Date Created(date)
+> Group Member: Name(auto number), lookup(Contact), lookup(Group)
 
-> -Main Page(url)
+> Like List: Name(auto number), lookup(Contact), lookup(Post)
 
-> -Total Members(rollup)
+> Ad Feed: name(auto number), lookup(Contact), lookup(Ad)
 
-> Post
-
-> -Name(auto number)
-
-> -Contact
-
-> -Time Created(date/time)
-
-> -Edited(checkbox)
-
-> -Flagged(checkbox)
-
-> -Total Likes(rollup)
-
-> Ad
-
-> -Name(text)
-
-> -Account
-
-> -Record Types(Graphic/Video)
-
-> -length(number)
-
-> -video format(picklist)
-
-> -cost per ad(currency)
-
-> -total views(rollup)
-
-> -total revenue generated(formula)
-
-> Group Member
-
-> -Name(auto number)
-
-> -lookup(Contact)
-
-> -lookup(Group)
-
-> Like List
-
-> -Name(auto number)
-
-> -lookup(Contact)
-
-> -lookup(Post)
-
-> Ad Feed
-
-> -name(auto number)
-
-> -lookup(Contact)
-
-> -lookup(Ad)
-
-> Friends List
-
-> -Name(auto number)
-
-> -lookup(Contact) (Master Detail)
-
-> -lookup(Contact) (Lookup)
-
-> -Request accepted(checkbox)
+> Friends List: Name(auto number), lookup(Contact) (Master Detail), lookup(Contact) (Lookup), Request accepted(checkbox)
 
 Appendix B (Roles and Permissions)
 
-> CEO
+> CEO: crud everything (through view/edit all data)
 
-> crud everything (through view/edit all data)
+> Moderator: rd posts (only delete flagged posts), r contacts (personal info hidden)
 
-> Moderator
+> Mod Manager (permission set): Moderator plus d contacts, r contact.email to ban reuse
 
-> rd posts (only delete flagged posts)
+> Market Research Manager: r everything (personal info hidden)
 
-> r contacts (personal info hidden)
-
-> Mod Manager (permission set)
-
-> Moderator plus d contacts 
-
-> r contact.email to ban reuse
-
-> Market Research Manager
-
-> r everything (personal info hidden)
-
-> Ad Manager
-
-> crud Accounts
-
-> crud ads
-
-> r contacts (personal info hidden)
+> Ad Manager: crud Accounts, crud ads, r contacts (personal info hidden)
