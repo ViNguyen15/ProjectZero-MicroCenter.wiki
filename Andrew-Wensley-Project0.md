@@ -6,7 +6,7 @@ Objects
 Security
 > **Org level:** Only CEO can login outside business hours.
 
-> **Object level:** list below
+> **Object level:** Roles and object level permissions in Appendix B
 
 > **Record level:** Moderators are given delete access to posts that have 'flagged for review' checkbox checked.
 
@@ -15,8 +15,6 @@ Security
 > **Hierarchy:** Cases can only be written by Moderator who creates the case and Mod manager. I don't believe cases are normally created by the user handling them but I'm using it as a chance to demonstrate hierarchical access.
 
 > **Permission sets:** Mod Manager has delete access for contacts through permission set.
-
-> Roles and object level permissions in Appendix B
 
 UI
 > **List views:**
