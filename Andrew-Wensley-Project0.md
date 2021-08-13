@@ -8,7 +8,7 @@ Security
 
 > **Object level:** Roles and object level permissions in Appendix B
 
-> **Record level:** Moderators are given delete access to posts that have 'flagged for review' checkbox checked.
+> **Record level:** Moderators are given delete access to posts that have 'flagged for review' checkbox checked. (I'm having issues deleting posts but moderators do have write access to only posts flagged for review)
 
 > **Field level:** Moderators have no read access to personal data, Mod Manager has read access for email only, used to ban that email from creating more accounts.
 
