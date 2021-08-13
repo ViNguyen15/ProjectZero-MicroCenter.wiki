@@ -31,7 +31,7 @@ UI
 
 > **Record types:** Ads have two available types; Graphic and Video. Video Format is restricted to Not Applicable for Graphic Ads.
 
-> **Dynamic Forms:** Ad Record page updated to Lightning, Length and Video Format visible only on Ads with Video Format set to Not Applicable.
+> **Dynamic Forms:** Ad Record page updated to Lightning. Length and Video Format visible only on Ads with Video Format set to Not Applicable.
 
 Appendix A (Objects)
 > Account: defaults
