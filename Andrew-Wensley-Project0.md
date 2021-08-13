@@ -24,72 +24,72 @@ UI
 > Dynamic Forms:
 
 Appendix A (Objects)
-Accounts
-Contacts
-Cases
--lookup(Post)
+> Accounts
+> Contacts
+> Cases
+> -lookup(Post)
 
-Group
--Group Name(text)
--Date Created(date)
--Main Page(url)
--Total Members(rollup)
+> Group
+> -Group Name(text)
+> -Date Created(date)
+> -Main Page(url)
+> -Total Members(rollup)
 
-Post
--Name(auto number)
--Contact
--Time Created(date/time)
--Edited(checkbox)
--Flagged(checkbox)
--Total Likes(rollup)
+> Post
+> -Name(auto number)
+> -Contact
+> -Time Created(date/time)
+> -Edited(checkbox)
+> -Flagged(checkbox)
+> -Total Likes(rollup)
 
-Ad
--Name(text)
--Account
--Record Types(Graphic/Video)
--length(number)
--video format(picklist)
--cost per ad(currency)
--total views(rollup)
--total revenue generated(formula)
+> Ad
+> -Name(text)
+> -Account
+> -Record Types(Graphic/Video)
+> -length(number)
+> -video format(picklist)
+> -cost per ad(currency)
+> -total views(rollup)
+> -total revenue generated(formula)
 
-Group Member
--Name(auto number)
--lookup(Contact)
--lookup(Group)
+> Group Member
+> -Name(auto number)
+> -lookup(Contact)
+> -lookup(Group)
 
-Like List
--Name(auto number)
--lookup(Contact)
--lookup(Post)
+> Like List
+> -Name(auto number)
+> -lookup(Contact)
+> -lookup(Post)
 
-Ad Feed
--name(auto number)
--lookup(Contact)
--lookup(Ad)
+> Ad Feed
+> -name(auto number)
+> -lookup(Contact)
+> -lookup(Ad)
 
-Friends List
--Name(auto number)
--lookup(Contact) (Master Detail)
--lookup(Contact) (Lookup)
--Request accepted(checkbox)
+> Friends List
+> -Name(auto number)
+> -lookup(Contact) (Master Detail)
+> -lookup(Contact) (Lookup)
+> -Request accepted(checkbox)
 
 Appendix B (Roles and Permissions)
-CEO
-crud everything (through view/edit all data)
+> CEO
+> crud everything (through view/edit all data)
 
-Moderator
-rd posts (only delete flagged posts)
-r contacts (personal info hidden)
+> Moderator
+> rd posts (only delete flagged posts)
+> r contacts (personal info hidden)
 
-Mod Manager (permission set)
-Moderator plus d contacts 
-r contact.email to ban reuse
+> Mod Manager (permission set)
+> Moderator plus d contacts 
+> r contact.email to ban reuse
 
-Market Research Manager
-r everything (personal info hidden)
+> Market Research Manager
+> r everything (personal info hidden)
 
-Ad Manager
-crud Accounts
-crud ads
-r contacts (personal info hidden)
+> Ad Manager
+> crud Accounts
+> crud ads
+> r contacts (personal info hidden)
