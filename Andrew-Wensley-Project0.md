@@ -6,15 +6,17 @@ Data Model
 Security
 > **Org level:** Only CEO can login outside business hours.
 
-> **Object level:** Roles and object level permissions in Appendix B
+> **Object level:** Roles and object level permissions in Appendix B.
 
-> **Record level:** Moderators are given delete access to posts that have 'flagged for review' checkbox checked. (I'm having issues deleting posts but moderators do have write access to only posts flagged for review)
+> **Record level:** Moderators are given delete access to posts that have 'flagged for review' checkbox checked.
 
 > **Field level:** Moderators have no read access to personal data, Mod Manager has read access for email only, used to ban that email from creating more accounts.
 
 > **Hierarchy:** Cases can only be written by Moderator who creates the case and Mod manager. I don't believe cases are normally created by the user handling them but I'm using it as a chance to demonstrate hierarchical access.
 
 > **Permission sets:** Mod Manager has delete access for contacts through permission set.
+
+> Note: Deletion privileges for moderators are currently non-functional, edit access is available in it's place. As sharing rules are unable to extend delete access we will need a trigger to transfer ownership of flagged posts to the assigned moderator or queue. Deletion of banned contacts by Mod Manager is held up by field level access for personal data, will have to either extend visibility for Mod Manager or transfer contact deletion responsibilities to another employee.
 
 UI
 > **List views:**
