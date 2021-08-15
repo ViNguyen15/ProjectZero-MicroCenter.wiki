@@ -1,7 +1,5 @@
 -requirements
 
-Dynamic forms
-
 Optionally one action button which you know you want
 
 
