@@ -15,12 +15,6 @@ Groups name overlaps with preexisting tab
 
 Add total friends field in contact (see friends list situation below)
 
-Add list view(friends vs friend requests)
-
-Page layouts for standard objects?
-
-Clean up records
-
 Add buttons for create new junctions
 
 
