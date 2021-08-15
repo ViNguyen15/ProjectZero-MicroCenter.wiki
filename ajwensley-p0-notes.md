@@ -27,7 +27,7 @@ Flagged Post Queue created as a queue for moderator team, no functionality yet.
 Added cases for posts flagged for review.
 Added record types for ad, graphic or video.
 Added filtered lists for ad type.
-Added charts for revenue, both y ad and by company.
+Added charts for revenue, both by ad and by company.
 
 Friends list has lookup relationship and master detail with contacts.
 Could create rollup field for number of friends for each contact but can't rollup the lookup side, would have to double the records and flip them, that would give me each value on the master detail side once.
