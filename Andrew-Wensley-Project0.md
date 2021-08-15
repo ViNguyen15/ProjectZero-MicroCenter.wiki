@@ -16,7 +16,7 @@ Security
 
 > **Permission sets:** Mod Manager has delete access for contacts through permission set.
 
-> Note: Deletion privileges for moderators are currently non-functional, edit access is available in it's place. As sharing rules are unable to extend delete access we will need a trigger to transfer ownership of flagged posts to the assigned moderator or queue. Deletion of banned contacts by Mod Manager is held up by field level access for personal data, will have to either extend visibility for Mod Manager or transfer contact deletion responsibilities to another employee.
+> Note: Deletion privileges for moderators are currently non-functional, edit access is available in it's place. As sharing rules are unable to extend delete access we will need a trigger to transfer ownership of flagged posts to the assigned moderator or queue. Deletion of banned contacts by Mod Manager is held up by field level access for personal data, will have to either extend visibility of personal data to the Mod Manager or transfer contact deletion responsibilities to another employee.
 
 UI
 > **List views:**
