@@ -36,7 +36,7 @@ UI
 Appendix A (Objects)
 > Account: defaults
 
-> Contact: defaults
+> Contact: Banned(checkbox)
 
 > Case: lookup(Post)
 
