@@ -27,7 +27,7 @@
 
 > Ad Assignment Comittee created as public group between Ad Manager and Market Research Manager, no functionality yet.
 
-> Flagged Post Queue created as a queue for moderator team, no functionality yet.
+> Flagged Post Queue created as a queue for moderator team, no functionality yet. Trigger implemented to transfer ownership of flagged posts to queue, don't know how queues work after that.
 
 > Added cases for posts flagged for review.
 
