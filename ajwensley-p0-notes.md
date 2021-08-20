@@ -6,8 +6,6 @@
 
 > Implement duplicate junction prevention trigger
 
-> Implement banning users (specific permissions) (Contacts can't be assigned to queues, maybe trigger around this)
-
 
 -problems
 
@@ -42,6 +40,8 @@
 > Added filtered lists for ad type.
 
 > Added charts for revenue, both by ad and by company.
+
+> Trigger for transferring ownership of banned contacts to Mod Manager for deletion implemented, only works when Mod Manager is an active User
 
 
 
