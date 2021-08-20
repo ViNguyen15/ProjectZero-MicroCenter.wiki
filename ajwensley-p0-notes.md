@@ -4,7 +4,7 @@
 
 > Complete testing methods
 
-> Implement duplicate junction prevention trigger
+> Junction prevention trigger doesn't work on updating friends list yet
 
 > Fix try catch on banning contacts
 
