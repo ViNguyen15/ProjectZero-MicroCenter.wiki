@@ -1,6 +1,12 @@
--requirements
+-todo
 
-> Optionally one action button which you know you want
+> More specific exception for TRU test for createMirrors
+
+> Complete testing methods
+
+> Implement duplicate junction prevention trigger
+
+> Implement banning users (specific permissions)
 
 
 -problems
