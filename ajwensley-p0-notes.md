@@ -6,7 +6,7 @@
 
 > Implement duplicate junction prevention trigger
 
-> Implement banning users (specific permissions)
+> Implement banning users (specific permissions) (Contacts can't be assigned to queues, maybe trigger around this)
 
 
 -problems
