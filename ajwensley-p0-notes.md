@@ -6,6 +6,10 @@
 
 > Implement duplicate junction prevention trigger
 
+> Fix try catch on banning contacts
+
+> Fix names of classes
+
 
 -problems
 
