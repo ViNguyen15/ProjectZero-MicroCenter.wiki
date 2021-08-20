@@ -4,8 +4,6 @@
 
 > Complete testing methods
 
-> Junction prevention trigger doesn't work on updating friends list yet
-
 > Fix try catch on banning contacts
 
 > Fix names of classes
@@ -23,7 +21,7 @@
 
 > Add total friends field in contact (see friends list situation below)
 
-> Add buttons for create new junctions
+> Junction prevention trigger doesn't work on updating friends list
 
 
 
