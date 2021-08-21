@@ -10,9 +10,9 @@
 
 > Fix try catch on banning contacts
 
-> Fix internal duplicate check iin createMirrors
+> Fix internal duplicate check in createMirrors
 
-> More specific exception for TRU test for createMirrors
+> More specific exceptions
 
 > Fix names of classes
 
