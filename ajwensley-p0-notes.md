@@ -1,7 +1,5 @@
 -todo
 
-> More specific exception for TRU test for createMirrors
-
 > Complete testing methods (TP, TN, TS, TB, TRU for all trigger events and methods)
 
 > > createMirrors, deleteMirrors
@@ -11,6 +9,8 @@
 > > checkDuplicates for Friends List, Group Member, and Like List
 
 > Fix try catch on banning contacts
+
+> More specific exception for TRU test for createMirrors
 
 > Fix names of classes
 
