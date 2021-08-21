@@ -2,7 +2,7 @@
 
 > Complete testing methods (TP, TN, TS, TB, TRU for all trigger events and methods)
 
-> > createMirrors, deleteMirrors
+> > createMirrors, deleteMirrors (separate classes?)
 
 > > transferFlaggedPost, transferFlaggedContact
 
