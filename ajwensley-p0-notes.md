@@ -10,7 +10,7 @@
 
 > Fix try catch on banning contacts
 
-> Fix internal duplicate check in createMirrors
+> Fix internal duplicate check in createMirrors (maybe not, already at least O(n^2))
 
 > More specific exceptions
 
