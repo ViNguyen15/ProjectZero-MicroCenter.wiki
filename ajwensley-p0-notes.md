@@ -2,7 +2,13 @@
 
 > More specific exception for TRU test for createMirrors
 
-> Complete testing methods
+> Complete testing methods (TP, TN, TS, TB, TRU for all trigger events and methods)
+
+> > createMirrors, deleteMirrors
+
+> > transferFlaggedPost, transferFlaggedContact
+
+> > checkDuplicates for Friends List, Group Member, and Like List
 
 > Fix try catch on banning contacts
 
