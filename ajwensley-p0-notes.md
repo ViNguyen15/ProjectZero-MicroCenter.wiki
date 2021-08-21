@@ -1,6 +1,6 @@
 -todo
 
-> Complete testing methods (TP, TN, TS, TB, TRU for all trigger events and methods)
+> Complete testing methods (For every trigger (TP, TN, TS, TB, TRU for all (trigger events and methods)))
 
 > > createMirrors, deleteMirrors (separate classes?)
 
