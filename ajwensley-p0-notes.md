@@ -10,11 +10,13 @@
 
 > Fix try catch on banning contacts
 
-> Fix interaction between checkDuplicates and creteMirrors
+> Fix internal duplicate check iin createMirrors
 
 > More specific exception for TRU test for createMirrors
 
 > Fix names of classes
+
+> Clean up DuplicatePreventionTest
 
 
 -problems
