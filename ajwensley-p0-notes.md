@@ -10,6 +10,10 @@
 
 > Fix try catch on banning contacts
 
+> Update functionality of checkDuplicates to include records to be input, maybe separate records for separate input
+
+> Fix interaction between checkDuplicates and creteMirrors
+
 > More specific exception for TRU test for createMirrors
 
 > Fix names of classes
