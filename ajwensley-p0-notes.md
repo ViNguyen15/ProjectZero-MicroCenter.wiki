@@ -14,7 +14,7 @@ Planned process automation
 
 > Workflows
 
-> > Create task for moderator when a post is flagged
+> > Create review task for moderator when a post is flagged
 
 > > Email contact when they receive friend request
 
