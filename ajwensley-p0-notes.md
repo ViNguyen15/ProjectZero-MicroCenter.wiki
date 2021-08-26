@@ -1,23 +1,42 @@
+Planned process automation
+
+> Validation Rules
+
+> > Flagged contacts can't create new posts
+
+> > Emails from banned contacts can't be used again for new contacts
+
+> Approval Processes
+
+> > Approve cases for banning contacts
+
+> > Approve new ads
+
+> Workflows
+
+> > Create task for moderator when a post is flagged
+
+> > Email contact when they receive friend request
+
+> Process Builder
+
+> > Create case against user after a set amount of removed posts
+
+> > (maybe) Log email of banned contacts, could be part of flow
+
+> Flows
+
+> > Guide moderators through banning contacts
+
+> > (maybe) Remove all of a banned contact's remaining posts
+
 -todo
-
-> Complete testing methods (For every trigger all (trigger events and methods (TP, TN, TS, TB, TRU)))
-
-> > createMirrors, deleteMirrors (separate classes?)
-
-> > transferFlaggedPost, transferFlaggedContact
-
-> > checkDuplicates for Friends List, Group Member, and Like List
 
 > Fix try catch on banning contacts
 
 > Fix internal duplicate check in createMirrors (maybe not, already at least O(n^2))
 
 > More specific exceptions
-
-> Fix names of classes
-
-> Clean up DuplicatePreventionTest
-
 
 -problems
 
