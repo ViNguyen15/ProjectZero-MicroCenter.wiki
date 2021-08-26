@@ -8,9 +8,9 @@ Planned process automation
 
 > Approval Processes
 
-> > Approve cases for banning contacts
+> > Mod Manager approves cases for banning contacts
 
-> > Approve new ads
+> > Ad Manager approves new ads
 
 > Workflows
 
