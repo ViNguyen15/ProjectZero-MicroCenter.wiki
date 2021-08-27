@@ -4,7 +4,7 @@ Planned process automation
 
 > > (Ready for test) Flagged contacts can't create new posts
 
-> > Emails from banned contacts can't be used again for new contacts
+> > (Ready for test) Emails from banned contacts can't be used again for new contacts (Mediated by flow 2)
 
 > Approval Processes
 
@@ -29,6 +29,8 @@ Planned process automation
 > Flows
 
 > > (Not yet implemented) Guide moderators through banning contacts (reset flagged count if not banned)
+
+> > (Ready for test) Checks if email field for new contact is associated with a previously banned contact and triggers validation rule 2
 
 > > (maybe) Remove all of a banned contact's remaining posts
 
