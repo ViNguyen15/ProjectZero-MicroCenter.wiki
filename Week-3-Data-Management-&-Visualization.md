@@ -1,5 +1,4 @@
-Data Management & Visualization
----------
+
 What are the different ways we can import data?
 - Third-Party Tools
 - Data Import Wizard
