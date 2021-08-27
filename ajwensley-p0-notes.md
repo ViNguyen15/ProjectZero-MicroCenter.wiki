@@ -8,9 +8,9 @@ Planned process automation
 
 > Approval Processes
 
-> > (not yet implemented) Mod Manager approves Banned Email object for banning contacts
+> > (Inactive, ready for test) Mod Manager approves Banned Email object for banning contacts (currently reviewed by moderator, in theory should be mod manager)
 
-> > (Ready for test) Ad Manager approves new ads (Currently allows choice of review but theoretically should go to the Ad Manager)
+> > (Inactive, ready for test) Ad Manager approves new ads (Currently allows choice of review but theoretically should go to the Ad Manager)
 
 > Workflows
 
