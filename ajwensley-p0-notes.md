@@ -8,13 +8,13 @@ Planned process automation
 
 > Approval Processes
 
-> > (not yet implemented) Mod Manager approves cases for banning contacts
+> > (not yet implemented) Mod Manager approves Banned Email object for banning contacts
 
 > > (Ready for test) Ad Manager approves new ads (Currently allows choice of review but theoretically should go to the Ad Manager)
 
 > Workflows
 
-> > (Ready for test) Create review task for moderator when a post is flagged
+> > (Bugged) Create review task for moderator when a post is flagged
 
 > > (Ready for test) Email contact when they receive friend request
 
@@ -22,15 +22,13 @@ Planned process automation
 
 > > (Bugged) Increments flagged post count for contact after every flag
 
-> > (Ready for test) Flags contact and creates case against user after a set amount of flagged posts (Should be changed to fire when contact is updated)
-
-> > (maybe) Log email of banned contacts, could be part of flow
+> > (Needs update) Flags contact and creates case against user after a set amount of flagged posts (Should be changed to fire when contact is updated)
 
 > Flows
 
-> > (Not yet implemented) Guide moderators through banning contacts (reset flagged count if not banned)
+> > (Not yet implemented) Guide moderators through banning contacts (reset flagged count if not banned) (get back to this one)
 
-> > (Ready for test) Checks if email field for new contact is associated with a previously banned contact and triggers validation rule 2
+> > (Needs update) Checks if email field for new contact is associated with a previously banned contact and triggers validation rule 2
 
 > > (maybe) Remove all of a banned contact's remaining posts
 
