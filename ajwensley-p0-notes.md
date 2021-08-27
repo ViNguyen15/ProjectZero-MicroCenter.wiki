@@ -14,7 +14,7 @@ Planned process automation
 
 > Workflows
 
-> > (Bugged) Create review task for moderator when a post is flagged
+> > (Finished) Create review task for moderator when a post is flagged
 
 > > (Ready for test) Email contact when they receive friend request
 
