@@ -22,7 +22,7 @@ Planned process automation
 
 > > (Bugged) Increments flagged post count for contact after every flag (currently probably fires again when post is removed)
 
-> > (Ready for test) Create case against user after a set amount of removed posts (Should be changed to fire when contact is updated)
+> > (Ready for test) Flags contact and creates case against user after a set amount of flagged posts (Should be changed to fire when contact is updated)
 
 > > (maybe) Log email of banned contacts, could be part of flow
 
