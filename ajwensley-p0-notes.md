@@ -28,7 +28,7 @@ Planned process automation
 
 > > (Not yet implemented) Guide moderators through banning contacts (reset flagged count if not banned) (get back to this one)
 
-> > (Ready for test) Checks if email field for new contact is associated with a previously banned contact and triggers validation rule 2
+> > (Finished) Checks if email field for new contact is associated with a previously banned contact and triggers validation rule 2
 
 > > (maybe) Remove all of a banned contact's remaining posts
 
