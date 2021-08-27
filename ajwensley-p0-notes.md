@@ -16,7 +16,7 @@ Planned process automation
 
 > > (Finished) Create review task for moderator when a post is flagged
 
-> > (Ready for test) Email contact when they receive friend request
+> > (Ready for test) Email contact when they receive friend request (need to learn how to send emails to specific addresses)
 
 > Process Builder
 
