@@ -20,7 +20,9 @@ Planned process automation
 
 > Process Builder
 
-> > Create case against user after a set amount of removed posts (currently only increments)
+> > Increments flagged post count for contact after every flag (currently probably fires again when post is removed)
+
+> > Create case against user after a set amount of removed posts
 
 > > (maybe) Log email of banned contacts, could be part of flow
 
