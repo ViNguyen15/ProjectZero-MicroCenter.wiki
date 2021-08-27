@@ -22,7 +22,7 @@ Planned process automation
 
 > > (Finished) Increments flagged post count for contact after every flag
 
-> > (Bugged) Flags contact and submits Banned Email object for approval after a set amount of flagged posts (could be changed to fire when contact is updated)
+> > (Finished) Flags contact and submits Banned Email object for approval after a set amount of flagged posts (could be changed to fire when contact is updated)
 
 > Flows
 
