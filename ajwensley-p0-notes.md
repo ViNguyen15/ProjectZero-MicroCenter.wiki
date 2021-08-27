@@ -28,7 +28,7 @@ Planned process automation
 
 > Flows
 
-> > (Not yet implemented) Guide moderators through banning contacts
+> > (Not yet implemented) Guide moderators through banning contacts (reset flagged count if not banned)
 
 > > (maybe) Remove all of a banned contact's remaining posts
 
