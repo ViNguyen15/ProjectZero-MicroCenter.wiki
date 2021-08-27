@@ -20,7 +20,7 @@ Planned process automation
 
 > Process Builder
 
-> > (Bugged) Increments flagged post count for contact after every flag
+> > (Finished) Increments flagged post count for contact after every flag
 
 > > (Needs update) Flags contact and creates case against user after a set amount of flagged posts (Should be changed to fire when contact is updated)
 
