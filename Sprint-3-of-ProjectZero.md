@@ -5,7 +5,7 @@
 * You will need to declaratively program automation that demonstrates your complete understanding of Salesforce process automation tools. 
 * * These topics include: 
 * * * Workflows, 
-* * * Process Builder, 
+    * Process Builder, 
 * * * Approval Processes, 
 * * * Flows, and 
 * * * Validation Rules. 
