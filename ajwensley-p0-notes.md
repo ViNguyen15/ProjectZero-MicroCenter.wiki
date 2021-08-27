@@ -2,33 +2,33 @@ Planned process automation
 
 > Validation Rules
 
-> > Flagged contacts can't create new posts
+> > (Ready for test) Flagged contacts can't create new posts
 
 > > Emails from banned contacts can't be used again for new contacts
 
 > Approval Processes
 
-> > Mod Manager approves cases for banning contacts
+> > (not yet implemented) Mod Manager approves cases for banning contacts
 
-> > Ad Manager approves new ads
+> > (Review and test) Ad Manager approves new ads
 
 > Workflows
 
-> > Create review task for moderator when a post is flagged
+> > (Ready for test) Create review task for moderator when a post is flagged
 
-> > Email contact when they receive friend request
+> > (Ready for test) Email contact when they receive friend request
 
 > Process Builder
 
-> > Increments flagged post count for contact after every flag (currently probably fires again when post is removed)
+> > (Bugged) Increments flagged post count for contact after every flag (currently probably fires again when post is removed)
 
-> > Create case against user after a set amount of removed posts
+> > (Should add more features) Create case against user after a set amount of removed posts
 
 > > (maybe) Log email of banned contacts, could be part of flow
 
 > Flows
 
-> > Guide moderators through banning contacts
+> > (Not yet implemented) Guide moderators through banning contacts
 
 > > (maybe) Remove all of a banned contact's remaining posts
 
