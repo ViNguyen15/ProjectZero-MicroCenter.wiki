@@ -10,7 +10,7 @@ Planned process automation
 
 > > (not yet implemented) Mod Manager approves cases for banning contacts
 
-> > (Review and test) Ad Manager approves new ads
+> > (Ready for test) Ad Manager approves new ads (Currently allows choice of review but theoretically should go to the Ad Manager)
 
 > Workflows
 
