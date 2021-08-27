@@ -9,6 +9,6 @@
     * Approval Processes, 
     * Flows, and 
     * Validation Rules. 
-* For this, you need to have at least **two examples** of each used in distinct ways.
+* For this, you need to have at **least two examples** of each used in distinct ways.
 
 **Due on Wednesday, September 1st as a 5-minute presentation to the cohort**
