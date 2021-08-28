@@ -4,7 +4,9 @@ Planned process automation
 
 > > (Finished) Flagged contacts can't create new posts
 
-> > (Finished) Emails from banned contacts can't be used again for new contacts (Mediated by flow 2)
+> > (Removed) Emails from banned contacts can't be used again for new contacts (Mediated by flow 2)
+
+> > (Finished) Ad feeds can't be created until it's ad has been approved
 
 > Approval Processes
 
@@ -26,13 +28,13 @@ Planned process automation
 
 > Flows
 
-> > (Not yet implemented) Guide moderators through banning contacts (reset flagged count if not banned) (get back to this one)
+> > (Scrapped) Guide moderators through banning contacts (reset flagged count if not banned) (get back to this one)
 
 > > (Finished) Checks if email field for new contact is associated with a previously banned contact and triggers validation rule 2
 
 > > (Finished with problem) Set's banned field on contact to true whenever a new Banned Email object is created for it's email (Currently conflicts with validation rule 2)
 
-> > (maybe) Remove all of a banned contact's remaining posts
+> > (Scrapped) Remove all of a banned contact's remaining posts
 
 -todo
 
