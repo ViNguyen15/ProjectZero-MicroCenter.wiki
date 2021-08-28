@@ -45,7 +45,7 @@ Triggers
 
 > **Create/Delete Mirrors:** Creates an identical but reversed copy of any accepted Friend Request, and deletes both entries if either is ever deleted
 
-> (Context: Friends List is a junction object between two contacts, but a junction can't have two master detail relationships to the same object. This method must be implemented to ensure proper deletion of junctions when either contact is deleted)
+> (Context: Friends List is a junction object between two contacts, but a junction can't have two master detail relationships to the same object. This method must be implemented to ensure proper deletion of junctions when either contact is deleted.)
 
 Part 3
 
