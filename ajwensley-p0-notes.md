@@ -2,7 +2,7 @@ Planned process automation
 
 > Validation Rules
 
-> > (Finished) Flagged contacts can't create new posts
+> > (Finished) Banned contacts can't create new posts
 
 > > (Removed) Emails from banned contacts can't be used again for new contacts (Mediated by flow 2)
 
