@@ -32,7 +32,7 @@ Planned process automation
 
 > > (Finished) Checks if email field for new contact is associated with a previously banned contact and triggers validation rule 2
 
-> > (Finished with problem) Set's banned field on contact to true whenever a new Banned Email object is created for it's email (Currently conflicts with validation rule 2)
+> > (Finished) Sets banned field on contact to true whenever a new Banned Email object is created for it's email
 
 > > (Scrapped) Remove all of a banned contact's remaining posts
 
