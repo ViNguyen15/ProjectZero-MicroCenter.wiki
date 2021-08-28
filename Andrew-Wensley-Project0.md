@@ -1,6 +1,7 @@
 Examples of Required Concepts
 
 Part 1
+
 Data Model
 > Appendix A
 
@@ -34,7 +35,20 @@ UI
 
 > **Dynamic Forms:** Ad Record page updated to Lightning. Length and Video Format not visible on Ads with Video Format set to Not Applicable.
 
+Part 2
+
+Triggers
+
+> **Prevent Duplicates** Displays an error whenever a duplicate junction object would be created (with the exception of Ad Feed)
+
+> **Transfer Flagged** Transfers ownership of any flagged post to the Moderator Queue and any banned Contact to the Mod Manager
+
+> **Create/Delete Mirrors** Creates an identical but reversed copy of any accepted Friend Request, and deletes both entries if either is ever deleted
+
+> (Context: Friends List is a junction object between two contacts, since a junction can't have two master detail relationships to the same object this method must be implemented to ensure proper deletion of junctions when either contact is deleted)
+
 Part 3
+
 Process automation
 
 > **Validation Rules**
@@ -43,7 +57,7 @@ Process automation
 
 > > Ad feeds can't be created until it's ad has been approved
 
->** Approval Processes** (Approvers are currently set to alternate users due to active user restrictions) 
+> **Approval Processes** (Approvers are currently set to alternate users due to active user restrictions) 
 
 > > Mod Manager approves Banned Email object for banning contacts
 
