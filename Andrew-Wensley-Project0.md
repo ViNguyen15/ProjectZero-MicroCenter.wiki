@@ -39,13 +39,13 @@ Part 2
 
 Triggers
 
-> **Prevent Duplicates** Displays an error whenever a duplicate junction object would be created (with the exception of Ad Feed)
+> **Prevent Duplicates:** Displays an error whenever a duplicate junction object would be created (with the exception of Ad Feed)
 
-> **Transfer Flagged** Transfers ownership of any flagged post to the Moderator Queue and any banned Contact to the Mod Manager
+> **Transfer Flagged:** Transfers ownership of any flagged post to the Moderator Queue and any banned Contact to the Mod Manager
 
-> **Create/Delete Mirrors** Creates an identical but reversed copy of any accepted Friend Request, and deletes both entries if either is ever deleted
+> **Create/Delete Mirrors:** Creates an identical but reversed copy of any accepted Friend Request, and deletes both entries if either is ever deleted
 
-> (Context: Friends List is a junction object between two contacts, since a junction can't have two master detail relationships to the same object this method must be implemented to ensure proper deletion of junctions when either contact is deleted)
+> (Context: Friends List is a junction object between two contacts, but a junction can't have two master detail relationships to the same object. This method must be implemented to ensure proper deletion of junctions when either contact is deleted)
 
 Part 3
 
