@@ -8,9 +8,9 @@ Planned process automation
 
 > Approval Processes
 
-> > (Inactive, ready for test) Mod Manager approves Banned Email object for banning contacts (should also automatically set ban checkbox on associated contact to true) (currently reviewed by moderator, in theory should be mod manager)
+> > (Finished) Mod Manager approves Banned Email object for banning contacts (currently reviewed by moderator, in theory should be mod manager)
 
-> > (Inactive, ready for test) Ad Manager approves new ads (Currently allows choice of review but theoretically should go to the Ad Manager)
+> > (Finished) Ad Manager approves new ads (Currently allows choice of review but theoretically should go to the Ad Manager)
 
 > Workflows
 
@@ -29,6 +29,8 @@ Planned process automation
 > > (Not yet implemented) Guide moderators through banning contacts (reset flagged count if not banned) (get back to this one)
 
 > > (Finished) Checks if email field for new contact is associated with a previously banned contact and triggers validation rule 2
+
+> > (Finished with problem) Set's banned field on contact to true whenever a new Banned Email object is created for it's email (Currently conflicts with validation rule 2)
 
 > > (maybe) Remove all of a banned contact's remaining posts
 
