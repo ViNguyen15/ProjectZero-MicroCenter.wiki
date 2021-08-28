@@ -1,5 +1,6 @@
 Examples of Required Concepts
 
+Part 1
 Data Model
 > Appendix A
 
@@ -32,6 +33,40 @@ UI
 > **Record types:** Ads have two available types; Graphic and Video. Video Format is restricted to Not Applicable for Graphic Ads.
 
 > **Dynamic Forms:** Ad Record page updated to Lightning. Length and Video Format not visible on Ads with Video Format set to Not Applicable.
+
+Part 3
+Process automation
+
+> **Validation Rules**
+
+> > Banned contacts can't create new posts
+
+> > Ad feeds can't be created until it's ad has been approved
+
+>** Approval Processes** (Approvers are currently set to alternate users due to active user restrictions) 
+
+> > Mod Manager approves Banned Email object for banning contacts
+
+> > Ad Manager approves new ads
+
+> **Workflows**
+
+> > Create review task for moderator when a post is flagged
+
+> > Email contact when they receive friend request
+
+> **Process Builder**
+
+> > Increments flagged post count for contact after every flag
+
+> > Flags contact and submits Banned Email object for approval after a set amount of flagged posts
+
+> **Flows**
+
+> >  Bans a new contact if its email field is associated with a previously banned contact
+
+> >  Bans a contact whenever a new Banned Email object is created for the contact's email
+
 
 Appendix A (Objects)
 > Account: defaults
