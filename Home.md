@@ -20,6 +20,8 @@ Welcome to the ProjectZero wiki!
 * [StandUp 8-25](https://github.com/ViNguyen15/ProjectZero/wiki/StandUp-8-25)
 * [StandUp 8-26](https://github.com/ViNguyen15/ProjectZero/wiki/StandUp-8-26)
 * [StandUp 8-27](https://github.com/ViNguyen15/ProjectZero/wiki/StandUp-8-27)
+* [StandUp 8-30](https://github.com/ViNguyen15/ProjectZero/wiki/StandUp-8-30)
+
 
 # NOTES and REVIEWS
 
