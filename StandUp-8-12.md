@@ -5,4 +5,4 @@ What are we working on today?
 - Working on setting up Security
 
 What issues are blocking us?
-None
+- None
