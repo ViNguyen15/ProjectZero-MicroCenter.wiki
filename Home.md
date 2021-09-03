@@ -24,11 +24,13 @@ Welcome to the ProjectZero wiki!
 * [StandUp 8-31](https://github.com/ViNguyen15/ProjectZero/wiki/StandUp-8-31)
 * [StandUp 9-01](https://github.com/ViNguyen15/ProjectZero/wiki/StandUp-9-1)
 * [StandUp 9-02](https://github.com/ViNguyen15/ProjectZero/wiki/StandUp-9-2)
+<!--
 * [StandUp 9-03](https://github.com/ViNguyen15/ProjectZero/wiki/StandUp-9-3)
 * [StandUp 9-07](https://github.com/ViNguyen15/ProjectZero/wiki/StandUp-9-7)
 * [StandUp 9-08](https://github.com/ViNguyen15/ProjectZero/wiki/StandUp-9-8)
 * [StandUp 9-09](https://github.com/ViNguyen15/ProjectZero/wiki/StandUp-9-9)
 * [StandUp 9-10](https://github.com/ViNguyen15/ProjectZero/wiki/StandUp-9-10)
+-->
 
 
 # NOTES and REVIEWS
