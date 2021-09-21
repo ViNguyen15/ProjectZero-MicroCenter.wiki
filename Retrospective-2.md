@@ -4,7 +4,7 @@ Progress so far:
 * Sushil finished two triggers and two tests, with 96% code coverage on testing.
 * Joshua finished all three triggers and tests, with 95% code coverage on testing.
 * Joe finished all three triggers and tests, with 85% code coverage on testing. 
-* * Joe also finished two validation rules for this week's assignment.
+  * Joe also finished two validation rules for this week's assignment.
 
 Roadblocks: 
 * Andrew has a trigger that he wants to have to check if a user is active or not as part of its process, but wasn't able to get that to work yet. 
